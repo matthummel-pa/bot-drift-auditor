@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot-Reality &amp; Drift Auditor help and support</title>
+<meta name="description" content="Free AI crawler checker: test robots.txt, llms.txt, agents.md, links and schema, then see what is worth fixing.">
+<link rel="canonical" href="https://matthummel-pa.github.io/bot-drift-auditor/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bot-Reality &amp; Drift Auditor help and support">
+<meta property="og:description" content="Free AI crawler checker: test robots.txt, llms.txt, agents.md, links and schema, then see what is worth fixing.">
+<meta property="og:url" content="https://matthummel-pa.github.io/bot-drift-auditor/">
+<meta property="og:image" content="https://matthummel-pa.github.io/bot-drift-auditor/img/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you save the address I enter?", "acceptedAnswer": {"@type": "Answer", "text": "The app does not save it. Your host may keep standard server logs."}}, {"@type": "Question", "name": "Why does a bot show \u201cpartly\u201d?", "acceptedAnswer": {"@type": "Answer", "text": "Its robots.txt rules allow some paths and block others."}}, {"@type": "Question", "name": "Why did the check fail?", "acceptedAnswer": {"@type": "Answer", "text": "The site may block automated visits, need a login, or not return an HTML page."}}, {"@type": "Question", "name": "Will an llms.txt file improve my rankings?", "acceptedAnswer": {"@type": "Answer", "text": "Do not count on it. Spend your effort on the pages first."}}]}, {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Bot-Reality & Drift Auditor", "applicationCategory": "WebApplication", "operatingSystem": "Web", "url": "https://bot-drift-auditor.netlify.app/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Matt Hummel", "url": "https://matthummel.com/"}}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="mark" href="https://matthummel.com/">Matt Hummel</a><a href="https://github.com/matthummel-pa/bot-drift-auditor">View repo</a></header>
+<main id="main">
+<p class="eyebrow">Help and support</p>
+<h1>Bot-Reality &amp; Drift Auditor</h1>
+<p class="lead">Check what a site tells AI crawlers against what its pages really serve.</p>
+<p class="actions"><a class="btn cta" href="https://bot-drift-auditor.netlify.app/">Try the tool</a> <a class="btn" href="https://github.com/matthummel-pa/bot-drift-auditor/issues/new">Report a problem</a></p>
+<nav aria-label="On this page"><a href="#start">Quick start</a><a href="#does">What it does</a><a href="#faq">Questions</a><a href="#limits">Limits</a><a href="#help">Get help</a></nav>
+<img src="img/result.png" alt="A verdict report for a made-up sample inn, ranked by what to fix first. Sample data.">
+<h2 id="start">How do I use it?</h2>
+<ol class="card"><li>Open the live tool.</li><li>Type a public web address, such as example.com.</li><li>Wait up to 30 seconds.</li><li>Read “Fix first”, then “Worth a look”.</li><li>Download the Markdown report.</li></ol>
+<h2 id="does">What does it do?</h2>
+<div class="grid"><div class="card"><h3>AI crawler rules</h3><p>Shows what robots.txt says to 12 search, user and training bots.</p></div><div class="card"><h3>AI files</h3><p>Looks for /llms.txt and /agents.md, including soft 404s.</p></div><div class="card"><h3>Link rot</h3><p>Checks the links inside those files.</p></div><div class="card"><h3>Claims</h3><p>Flags emails, phones, prices and old years it cannot match on the pages read.</p></div><div class="card"><h3>Honest verdict</h3><p>Separates fixes that matter from hype.</p></div></div>
+<h2 id="faq">Common questions</h2>
+<details class="card"><summary>Do you save the address I enter?</summary><p>The app does not save it. Your host may keep standard server logs.</p></details><details class="card"><summary>Why does a bot show “partly”?</summary><p>Its robots.txt rules allow some paths and block others.</p></details><details class="card"><summary>Why did the check fail?</summary><p>The site may block automated visits, need a login, or not return an HTML page.</p></details><details class="card"><summary>Will an llms.txt file improve my rankings?</summary><p>Do not count on it. Spend your effort on the pages first.</p></details>
+<h2 id="limits">What are the limits?</h2>
+<ul class="card"><li>Tested by unit tests and a single live run so far, not a wide set of sites.</li><li>It reads HTML before JavaScript runs.</li><li>Claim checks compare text. They cannot judge whether a statement is true.</li><li>robots.txt shows stated rules, not proof of what each bot does.</li><li>Rate limiting is in memory, per server instance.</li></ul>
+<h2 id="help">How do I get help?</h2>
+<div class="card"><p><a href="https://github.com/matthummel-pa/bot-drift-auditor/issues/new">Open an issue on GitHub</a>. Say what you did, what you expected and what happened. Add your browser and device. Issues are public, so leave out passwords and private details.</p>
+<p>Want help fixing your site? <a href="https://matthummel.com/">See my work at matthummel.com</a>.</p></div>
+</main>
+<footer><p><a href="https://bot-drift-auditor.netlify.app/">Live tool</a> · <a href="https://github.com/matthummel-pa/bot-drift-auditor">Source (MIT)</a> · <a href="https://labs.matthummel.com/">More free tools</a></p></footer>
+</body>
+</html>
