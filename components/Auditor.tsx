@@ -21,7 +21,7 @@ function Findings({ title, items, tone }: { title: string; items: Finding[]; ton
       {items.length === 0 ? <p className="text-muted">Nothing here.</p> : (
         <ul className="mt-2 space-y-3">
           {items.map((f) => (
-            <li key={f.title} className="border-l-4 border-line pl-3">
+            <li key={f.title} className="border-t border-line pt-3">
               <strong className="block">{f.title}</strong>
               <span className="text-muted">{f.detail}</span>
             </li>
@@ -34,7 +34,7 @@ function Findings({ title, items, tone }: { title: string; items: Finding[]; ton
 
 function Details({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <details className="card px-4">
+    <details className="card !py-0">
       <summary className="cursor-pointer py-3 font-semibold">{title}</summary>
       <div className="pb-4">{children}</div>
     </details>
@@ -94,9 +94,9 @@ export default function Auditor() {
             id="url" name="url" type="url" inputMode="url" autoCapitalize="none" autoCorrect="off" spellCheck={false}
             required value={url} onChange={(e) => setUrl(e.target.value)} placeholder="example.com"
             aria-invalid={error ? true : undefined} aria-describedby={error ? 'url-error' : 'url-help'}
-            className="min-h-12 w-full rounded-field border-[1.5px] border-field bg-card px-4 text-base"
+            className="field"
           />
-          <button type="submit" aria-disabled={busy} className={`${button} btn-cta shrink-0 ${busy ? 'cursor-wait opacity-70' : ''}`}>
+          <button type="submit" aria-disabled={busy} className={`${button} shrink-0 ${busy ? 'cursor-wait opacity-70' : ''}`}>
             {busy ? 'Checking…' : 'Run the check'}
           </button>
         </div>
@@ -109,19 +109,19 @@ export default function Auditor() {
       <div role="alert">{error && <p id="url-error" className="mt-2 font-semibold text-bad">{error}</p>}</div>
 
       {report && (
-        <div className="mt-6 space-y-6">
-          <section aria-labelledby="verdict" className="card card-ring p-5 sm:p-7">
+        <div className="mt-6 space-y-12">
+          <section aria-labelledby="verdict" className="card-key">
             <h2 id="verdict" ref={heading} tabIndex={-1} className="eyebrow">Reality Verdict</h2>
-            <p className="mt-2 text-2xl font-bold leading-snug">{report.verdict.headline}</p>
+            <p className="mt-3 font-display text-3xl font-extrabold leading-tight tracking-tight">{report.verdict.headline}</p>
             <p className="mt-1 text-sm text-muted">{report.target}</p>
             <Findings title="Fix first" items={report.verdict.fixNow} tone="text-bad" />
             <Findings title="Worth a look" items={report.verdict.worthALook} tone="text-warn" />
             <Findings title="Low value or hype" items={report.verdict.skipTheHype} tone="text-muted" />
-            <button type="button" onClick={download} className={`${button} btn-solid mt-7 w-full sm:w-auto`}>Download report (.md)</button>
+            <button type="button" onClick={download} className={`${button} btn-outline mt-7 w-full sm:w-auto`}>Download report (.md)</button>
           </section>
 
           <section aria-labelledby="evidence" className="space-y-3">
-            <h2 id="evidence" className="text-xl font-bold">The evidence</h2>
+            <h2 id="evidence" className="section-h">The evidence</h2>
             <Details title="Page structure">
               <ul>
                 <li>Words in raw HTML: {report.page.words}</li>
@@ -158,10 +158,10 @@ export default function Auditor() {
         </div>
       )}
 
-      <aside aria-labelledby="cta" className="card mt-12 p-5">
-        <h2 id="cta" className="text-lg font-bold">Want a hand with the fixes?</h2>
+      <aside aria-labelledby="cta" className="card mt-14">
+        <h2 id="cta" className="text-xl font-extrabold">Want a hand with the fixes?</h2>
         <p className="mt-1 text-muted">I build and repair sites for small businesses and agencies. No pressure, and the report is yours either way.</p>
-        <a href="https://matthummel.com/" onClick={() => track('cta_click')} className="mt-2 inline-block py-2 font-semibold text-accent underline underline-offset-4">
+        <a href="https://matthummel.com/" onClick={() => track('cta_click')} className="mt-2 inline-block py-2 font-semibold underline underline-offset-4">
           See my work at matthummel.com
         </a>
       </aside>
