@@ -117,7 +117,7 @@ export default function Auditor() {
             <Findings title="Fix first" items={report.verdict.fixNow} tone="text-bad" />
             <Findings title="Worth a look" items={report.verdict.worthALook} tone="text-warn" />
             <Findings title="Low value or hype" items={report.verdict.skipTheHype} tone="text-muted" />
-            <button type="button" onClick={download} className={`${button} mt-7 w-full sm:w-auto`}>Download report (.md)</button>
+            <button type="button" onClick={download} className={`${button} btn-outline mt-7 w-full sm:w-auto`}>Download report (.md)</button>
           </section>
 
           <section aria-labelledby="evidence" className="space-y-3">
