@@ -6,7 +6,7 @@ Check what a site tells AI crawlers against what its pages really serve.
 
 **[Try it live](https://bot-drift-auditor.netlify.app/)** · **[Help and support](https://matthummel-pa.github.io/bot-drift-auditor/)** · **[Release notes](https://github.com/matthummel-pa/bot-drift-auditor/releases)**
 
-![License: MIT](https://img.shields.io/badge/license-MIT-1d5fd6) ![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-15803d) ![Free](https://img.shields.io/badge/price-free-0f2a52)
+![License: MIT](https://img.shields.io/badge/license-MIT-0a192f) ![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-0a192f) ![Free](https://img.shields.io/badge/price-free-0a192f)
 
 **Who it is for:** Site owners, developers and agencies who want a straight answer about AI crawlers.
 
